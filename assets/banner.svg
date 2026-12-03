@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+  <title id="t">Ibtasam Ali - Automation Builder</title>
+  <desc id="d">Ibtasam Ali builds automations that save small businesses hours every week. Example flow: a form, then AI, then a Google Sheet, then a draft email to the business owner.</desc>
+  <style>
+    .dot { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .dot { animation: travel 4s ease-in-out infinite; }
+      .d2 { animation-delay: 0.8s; }
+      .d3 { animation-delay: 1.6s; }
+    }
+    @keyframes travel {
+      0%   { opacity: 0; transform: translateX(0); }
+      8%   { opacity: 1; }
+      22%  { opacity: 1; transform: translateX(28px); }
+      30%  { opacity: 0; transform: translateX(28px); }
+      100% { opacity: 0; transform: translateX(28px); }
+    }
+  </style>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="1198" height="358" rx="28" fill="#FBFAF7" stroke="#E6E4DC" stroke-width="2"/>
+
+  <!-- Left: pill, name, tagline -->
+  <g>
+    <rect x="64" y="56" width="320" height="50" rx="25" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+    <text x="224" y="90" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#0F6E56">Automation Builder</text>
+    <text x="64" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="500" fill="#1C1C1A">Ibtasam Ali</text>
+    <text x="64" y="244" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#6B6B66">Saving small businesses</text>
+    <text x="64" y="288" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#6B6B66">hours every week</text>
+  </g>
+
+  <!-- Right: example flow Form > AI > Sheet > Email -->
+  <g>
+    <!-- Connectors with arrowheads -->
+    <path d="M673 161 H693" stroke="#0F6E56" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M691 153 L703 161 L691 169 Z" fill="#0F6E56"/>
+    <path d="M837 161 H857" stroke="#0F6E56" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M855 153 L867 161 L855 169 Z" fill="#0F6E56"/>
+    <path d="M1001 161 H1021" stroke="#0F6E56" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M1019 153 L1031 161 L1019 169 Z" fill="#0F6E56"/>
+
+    <!-- Travelling dots (hidden in the still frame) -->
+    <circle class="dot d1" cx="673" cy="161" r="6" fill="#5DCAA5"/>
+    <circle class="dot d2" cx="837" cy="161" r="6" fill="#5DCAA5"/>
+    <circle class="dot d3" cx="1001" cy="161" r="6" fill="#5DCAA5"/>
+
+    <!-- Node cards -->
+    <rect x="545" y="100" width="122" height="122" rx="22" fill="#FFFFFF" stroke="#E6E4DC" stroke-width="2"/>
+    <text x="606" y="172" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1C1C1A">Form</text>
+
+    <rect x="709" y="100" width="122" height="122" rx="22" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2"/>
+    <text x="770" y="172" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#0F6E56">AI</text>
+
+    <rect x="873" y="100" width="122" height="122" rx="22" fill="#FFFFFF" stroke="#E6E4DC" stroke-width="2"/>
+    <text x="934" y="172" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1C1C1A">Sheet</text>
+
+    <rect x="1037" y="100" width="122" height="122" rx="22" fill="#FFFFFF" stroke="#E6E4DC" stroke-width="2"/>
+    <text x="1098" y="172" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1C1C1A">Email</text>
+
+    <!-- Captions -->
+    <text x="606" y="268" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6B6B66">New lead</text>
+    <text x="770" y="268" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6B6B66">Drafts</text>
+    <text x="934" y="268" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6B6B66">Logged</text>
+    <text x="1098" y="268" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6B6B66">To you</text>
+  </g>
+</svg>
